@@ -9,7 +9,6 @@ class Howl(commands.Cog):
         self.bot = bot
 
     @app_commands.command(name="howl", description="Aúlla con alguien bajo la luna 🌕")
-    @app_commands.guilds(discord.Object(id=config.GUILD_ID))
     async def howl(self, interaction: discord.Interaction, member: discord.Member):
         gifs = [
             "https://i.pinimg.com/736x/6f/22/2e/6f222e1b63fcf45638dcfbf4198f9bb4.jpg",

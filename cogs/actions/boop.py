@@ -9,7 +9,6 @@ class Boop(commands.Cog):
         self.bot = bot
 
     @app_commands.command(name="boop", description="Toca suavemente la nariz de alguien 🦊")
-    @app_commands.guilds(discord.Object(id=config.GUILD_ID))
     async def boop(self, interaction: discord.Interaction, member: discord.Member):
         gifs = [
             "https://i.pinimg.com/736x/5b/4a/03/5b4a03c07e49c19df9943b59a92dfec0.jpg",

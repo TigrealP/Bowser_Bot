@@ -9,7 +9,6 @@ class Sleep(commands.Cog):
         self.bot = bot
 
     @app_commands.command(name="sleep", description="¡Duerme juntito a alguien! 😻")
-    @app_commands.guilds(discord.Object(id=config.GUILD_ID))
     async def sleep(self, interaction: discord.Interaction, member: discord.Member):
         gifs = [
             "https://i.pinimg.com/1200x/4e/68/e6/4e68e682da2aee77acc408c530cba243.jpg",

@@ -9,7 +9,6 @@ class Pat(commands.Cog):
         self.bot = bot
 
     @app_commands.command(name="pat", description="Acaricia a alguien con ternura 🐾")
-    @app_commands.guilds(discord.Object(id=config.GUILD_ID))
     async def pat(self, interaction: discord.Interaction, member: discord.Member):
         gifs = [
             "https://i.pinimg.com/736x/a2/0b/12/a20b12d709c6cd35d958a409951998cb.jpg",

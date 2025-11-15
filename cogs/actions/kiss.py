@@ -9,7 +9,6 @@ class Kiss(commands.Cog):
         self.bot = bot
 
     @app_commands.command(name="kiss", description="Dale un beso a alguien 💋")
-    @app_commands.guilds(discord.Object(id=config.GUILD_ID))
     async def kiss(self, interaction: discord.Interaction, member: discord.Member):
         gifs = [
             "https://i.pinimg.com/1200x/74/99/ef/7499ef96db47d907312ad1e8ed59b913.jpg",

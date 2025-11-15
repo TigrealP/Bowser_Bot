@@ -9,7 +9,6 @@ class Hug(commands.Cog):
         self.bot = bot
 
     @app_commands.command(name="hug", description="Abraza tiernamente a alguien 🦊")
-    @app_commands.guilds(discord.Object(id=config.GUILD_ID))
     async def hug(self, interaction: discord.Interaction, member: discord.Member):
         gifs = [
             "https://pbs.twimg.com/media/F2tFg1MXUAgL3BJ?format=jpg&name=medium",

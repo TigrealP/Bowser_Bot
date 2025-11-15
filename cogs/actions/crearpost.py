@@ -9,7 +9,6 @@ class CrearPost(commands.Cog):
         self.bot = bot
 
     @app_commands.command(name="crearpost", description="📸 Crea un post con una imagen aleatoria del canal")
-    @app_commands.guilds(discord.Object(id=config.GUILD_ID))
     async def crearpost(self, interaction: discord.Interaction):
         await interaction.response.defer()  # da tiempo a la API para responder
 
